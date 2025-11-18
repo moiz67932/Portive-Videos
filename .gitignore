@@ -1,0 +1,5 @@
+/.env.local
+/google_oauth_client_secret.json
+/google_token.json
+/KMS
+/__pycache__
