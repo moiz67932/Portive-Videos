@@ -17,6 +17,12 @@ __pycache__/
 venv/
 .venv/
 
+.claude
+package-lock.json
+package.json
+node_modules/
+
+
 # Project-specific folders
 KMS/
 Website/
